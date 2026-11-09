@@ -4,6 +4,7 @@ window.currentModelData = {};
 // Update these IDs if model changes (use top-level parent nodes for each model)
 window.nodeMapping = {
     front: {
+        'Model F': ['WA_Model_F_L', 'WA_Model_F_R'],
         'Model E': ['WA_Model_E_L', 'WA_Model_E_R'],
         'Model D': ['WA_Model_D_L', 'WA_Model_D_R'],
         'Model C': ['WA_Model_C_L', 'WA_Model_C_R'],
